@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0242-valid-anagram) |
 | [0645-set-mismatch](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0645-set-mismatch) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0141-linked-list-cycle) |
+| [0148-sort-list](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0443-string-compression) |
@@ -241,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0169-majority-element) |
 | [0493-reverse-pairs](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0912-sort-an-array) |
@@ -251,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Merge Sort
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0148-sort-list) |
 | [0493-reverse-pairs](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0912-sort-an-array) |
 ## Bucket Sort
@@ -302,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0141-linked-list-cycle) |
+| [0148-sort-list](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0148-sort-list) |
 | [0203-remove-linked-list-elements](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0203-remove-linked-list-elements) |
 | [0237-delete-node-in-a-linked-list](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/akshitasohaney/DSA-leetcode/tree/master/0876-middle-of-the-linked-list) |
